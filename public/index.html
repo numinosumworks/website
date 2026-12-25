@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Numinosum Works: software with a shadow</title>
+<meta name="description" content="An umbrella for tools, products and projects, each named for something older than software.">
+<meta property="og:title" content="Numinosum Works">
+<meta property="og:description" content="Software with a shadow.">
+<meta property="og:image" content="https://numinosum.works/og.png">
+<meta property="og:url" content="https://numinosum.works">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14110F">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{--ink:#14110F;--deep:#0B0908;--abyss:#0F1513;--rule:#3A322A;--parch:#EDE3CF;--soft:#C9BFA9;--muted:#A89C86;--gold:#C9A24A;--verm:#E0553A;--sea:#7FA896;--display:"Cormorant Garamond",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--ink);color:var(--parch);font-family:var(--display);-webkit-font-smoothing:antialiased}
+a{color:var(--gold);text-decoration:none}
+a:hover{color:var(--parch)}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+h1,h2,h3,p{margin:0}
+.wrap{max-width:1160px;margin:0 auto;padding:0 40px}
+.mono{font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+header,footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+header{padding:28px 0;border-bottom:1px solid var(--rule)}
+.brand{display:flex;align-items:center;gap:14px;color:var(--parch);font-size:24px;font-weight:600;letter-spacing:.02em}
+nav{display:flex;flex-wrap:wrap;gap:28px}
+nav a,footer a{padding:14px 0}
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:56px;padding:96px 0 104px}
+.hero-text{flex:999 1 480px;min-width:0;display:flex;flex-direction:column;gap:28px}
+.hero-mark{flex:1 1 340px;display:flex;justify-content:center}
+.hero-mark svg{width:100%;max-width:420px;height:auto}
+.kicker{color:var(--gold);letter-spacing:.14em}
+h1{font-size:clamp(52px,8vw,104px);line-height:.98;font-weight:500;letter-spacing:-.01em}
+h1 em{color:var(--verm)}
+.lede{max-width:560px;font-size:24px;line-height:1.45;color:var(--soft)}
+.actions{display:flex;flex-wrap:wrap;gap:16px;padding-top:8px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;font-family:var(--mono);font-size:14px;letter-spacing:.06em}
+.btn.primary{background:var(--gold);color:var(--ink);text-transform:uppercase;font-weight:500}
+.btn.primary:hover{background:var(--parch);color:var(--ink)}
+.btn.ghost{border:1px solid #6B5E4C;color:var(--parch)}
+.btn.ghost:hover{border-color:var(--gold)}
+section{padding:72px 0 88px;border-top:1px solid var(--rule)}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px;padding-bottom:36px}
+.head .mono{color:var(--muted)}
+h2{font-size:52px;font-weight:500;line-height:1.05}
+.work{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px 32px;padding:26px 0;border-top:1px solid var(--rule)}
+.work:last-child{border-bottom:1px solid var(--rule)}
+.work .no{flex:0 0 56px;font-family:var(--mono);font-size:14px;color:var(--gold)}
+.work h3{flex:1 1 200px;font-size:36px;font-weight:500}
+.work p{flex:2 1 320px;font-size:21px;line-height:1.4;font-style:italic;color:var(--soft)}
+.work .state{flex:1 1 220px;font-family:var(--mono);font-size:13px;color:var(--muted)}
+.imprints-intro{max-width:640px;margin-bottom:40px;font-size:23px;line-height:1.45;color:var(--soft)}
+.cards{display:flex;flex-wrap:wrap;gap:24px}
+.card{flex:1 1 380px;min-width:0;padding:36px;border:1px solid var(--rule);background:var(--abyss);display:flex;flex-direction:column;gap:18px}
+.card .mono{color:var(--sea);letter-spacing:.12em}
+.card h3{font-size:46px;font-weight:500;line-height:1}
+.card p{font-size:22px;line-height:1.4;font-style:italic;color:var(--soft)}
+.about{display:flex;flex-wrap:wrap;gap:32px 72px;padding-bottom:96px}
+.about h2{flex:1 1 280px}
+.about div{flex:2 1 480px;min-width:0;display:flex;flex-direction:column;gap:22px;font-size:23px;line-height:1.5;color:var(--soft)}
+.about em{color:var(--parch)}
+footer{padding:28px 0 40px;border-top:1px solid var(--rule);font-family:var(--mono);font-size:13px;color:var(--muted)}
+footer div:last-child{display:flex;flex-wrap:wrap;gap:28px}
+@media (max-width:560px){.wrap{padding:0 22px}.hero{padding:56px 0 64px}h2{font-size:40px}.card{padding:26px}.card h3{font-size:38px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+<a class="brand" href="#top">
+<svg aria-hidden="true" width="36" height="36" viewBox="0 0 200 200" fill="none"><circle cx="100" cy="100" r="94" stroke="#C9A24A" stroke-width="6"/><path d="M100 14 L186 100 L100 186 L14 100 Z" stroke="#EDE3CF" stroke-width="5"/><circle cx="100" cy="100" r="42" stroke="#E0553A" stroke-width="6"/><circle cx="100" cy="100" r="10" fill="#EDE3CF"/></svg>
+Numinosum Works
+</a>
+<nav class="mono" aria-label="Main">
+<a href="#works">Works</a>
+<a href="#imprints">Imprints</a>
+<a href="#about">About</a>
+<a href="https://github.com/numinosumworks">GitHub</a>
+</nav>
+</header>
+
+<main>
+<div class="hero" id="top">
+<div class="hero-text">
+<div class="mono kicker">Tools · Products · Projects</div>
+<h1>Software with <em>a shadow.</em></h1>
+<p class="lede">An umbrella for the things we build. Each one is named for something older than software, and each is made to be felt before it is explained.</p>
+<div class="actions">
+<a class="btn primary" href="#works">See the works</a>
+<a class="btn ghost" href="mailto:hello@numinosum.works">hello@numinosum.works</a>
+</div>
+</div>
+<div class="hero-mark">
+<svg role="img" aria-label="Numinosum Works mandala mark" viewBox="0 0 400 400" fill="none">
+<circle cx="200" cy="200" r="194" stroke="#C9A24A" stroke-width="2"/>
+<circle cx="200" cy="200" r="182" stroke="#6B5E4C" stroke-width="1" stroke-dasharray="2 7"/>
+<path d="M200 18 L382 200 L200 382 L18 200 Z" stroke="#EDE3CF" stroke-width="1.5"/>
+<rect x="71" y="71" width="258" height="258" stroke="#C9A24A" stroke-width="1.5"/>
+<circle cx="200" cy="200" r="129" stroke="#6B5E4C" stroke-width="1"/>
+<path d="M200 71 L329 200 L200 329 L71 200 Z" stroke="#E0553A" stroke-width="2"/>
+<circle cx="200" cy="200" r="91" stroke="#EDE3CF" stroke-width="1.5"/>
+<path d="M200 18 V382 M18 200 H382" stroke="#3A322A" stroke-width="1"/>
+<circle cx="200" cy="200" r="52" fill="#0B0908" stroke="#C9A24A" stroke-width="3"/>
+<circle cx="200" cy="200" r="7" fill="#EDE3CF"/>
+<circle cx="200" cy="18" r="7" fill="#E0553A"/><circle cx="382" cy="200" r="7" fill="#E0553A"/><circle cx="200" cy="382" r="7" fill="#E0553A"/><circle cx="18" cy="200" r="7" fill="#E0553A"/>
+<circle cx="71" cy="71" r="4" fill="#C9A24A"/><circle cx="329" cy="71" r="4" fill="#C9A24A"/><circle cx="329" cy="329" r="4" fill="#C9A24A"/><circle cx="71" cy="329" r="4" fill="#C9A24A"/>
+</svg>
+</div>
+</div>
+
+<section id="works">
+<div class="head"><h2>The works</h2><div class="mono">Index · five names reserved</div></div>
+<div class="work"><div class="no">I</div><h3>Shadow</h3><p>What the conscious self refuses to see.</p><div class="state">Unannounced</div></div>
+<div class="work"><div class="no">II</div><h3>Persona</h3><p>The mask worn toward the world.</p><div class="state">Unannounced</div></div>
+<div class="work"><div class="no">III</div><h3>Temenos</h3><p>The protected precinct where the work can happen.</p><div class="state">Unannounced</div></div>
+<div class="work"><div class="no">IV</div><h3>Trickster</h3><p>The one who breaks the rules so something new gets in.</p><div class="state">Unannounced</div></div>
+<div class="work"><div class="no">V</div><h3>Mandala</h3><p>The circle that holds the whole together.</p><div class="state">Unannounced</div></div>
+</section>
+
+<section id="imprints">
+<div class="head" style="padding-bottom:20px"><h2>The imprints</h2><div class="mono">Two houses under one roof</div></div>
+<p class="imprints-intro">Some of the work answers to other names. Both keep the oldest rule of the unknown: say less than you saw.</p>
+<div class="cards">
+<div class="card">
+<svg aria-hidden="true" width="72" height="72" viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="46" stroke="#7FA896" stroke-width="2"/><path d="M18 48 C32 66 68 66 82 48" stroke="#EDE3CF" stroke-width="3" stroke-linecap="round"/><path d="M30 62 L26 71 M42 67 L40 77 M58 67 L60 77 M70 62 L74 71" stroke="#7FA896" stroke-width="2.5" stroke-linecap="round"/></svg>
+<div class="mono">Games</div>
+<h3>Nevertell</h3>
+<p>Some things are seen and never spoken of.</p>
+</div>
+<div class="card">
+<svg aria-hidden="true" width="72" height="72" viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="46" stroke="#7FA896" stroke-width="2"/><path d="M24 50 H76" stroke="#EDE3CF" stroke-width="3" stroke-linecap="round"/><path d="M36 42 V58 M50 42 V58 M64 42 V58" stroke="#7FA896" stroke-width="2.5" stroke-linecap="round"/></svg>
+<div class="mono">Clothing</div>
+<h3>Never Explain Anything</h3>
+<p>Worn, never explained.</p>
+</div>
+</div>
+</section>
+
+<section id="about" class="about">
+<h2>On the name</h2>
+<div>
+<p>Carl Jung used <em>numinosum</em> for whatever seizes a person before they can explain it: a presence, not an argument.</p>
+<p>Numinosum Works is where our tools, products and projects live. Every one takes its name from Jung's vocabulary, and the mark is a mandala: a circle squared, with a dark centre that holds a single point of light.</p>
+<p>The other half of the mood is H. P. Lovecraft's: the largest things are the ones you only glimpse, and the wise response is not to explain them.</p>
+</div>
+</section>
+</main>
+
+<footer>
+<div>Numinosum Works</div>
+<div>
+<a href="https://github.com/numinosumworks">github.com/numinosumworks</a>
+<a href="mailto:hello@numinosum.works">hello@numinosum.works</a>
+</div>
+</footer>
+
+</div>
+</body>
+</html>

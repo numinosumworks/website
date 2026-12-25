@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" role="img" aria-label="Numinosum Works mark">
+<rect width="200" height="200" fill="#14110F"/><g transform="translate(24 24) scale(0.76)">
+<circle cx="100" cy="100" r="95" stroke="#C9A24A" stroke-width="8.0"/>
+<path d="M100 12 L188 100 L100 188 L12 100 Z" stroke="#EDE3CF" stroke-width="6.4"/>
+<rect x="38" y="38" width="124" height="124" stroke="#C9A24A" stroke-width="4.800000000000001"/>
+<circle cx="100" cy="100" r="44" stroke="#E0553A" stroke-width="8.0"/>
+<circle cx="100" cy="100" r="26" fill="#0B0908" stroke="#C9A24A" stroke-width="4.800000000000001"/>
+<circle cx="100" cy="100" r="7" fill="#EDE3CF"/>
+<circle cx="100" cy="12" r="6" fill="#E0553A"/><circle cx="188" cy="100" r="6" fill="#E0553A"/><circle cx="100" cy="188" r="6" fill="#E0553A"/><circle cx="12" cy="100" r="6" fill="#E0553A"/>
+</g>
+</svg>
