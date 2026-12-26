@@ -4,15 +4,14 @@
 
 # website
 
-The source of [numinosum.works](https://numinosum.works), the website for [Numinosum Works](https://github.com/numinosumworks). It is a single static page with no build step. The only dependency, Three.js, is bundled in the repository.
+The source of [numinosum.works](https://numinosum.works), the website for [Numinosum Works](https://github.com/numinosumworks). It is a single static page with no build step and no dependencies.
 
 ## What is in here
 
 | Path | What it does |
 |---|---|
 | [`public/index.html`](public/index.html) | The whole site: markup and styles in one file |
-| [`public/mandala.js`](public/mandala.js) | The 3D mandala in the hero: the rings of the mark as a slow gyroscope |
-| [`public/vendor/`](public/vendor) | Three.js, bundled so the site loads nothing from other servers |
+| [`public/mandala.js`](public/mandala.js) | The hero logo in 3D, built from the measurements in `logo/mark.svg` in the branding repository |
 | [`public/favicon.svg`](public/favicon.svg) | The browser tab icon |
 | [`public/og.png`](public/og.png) | The image shown when the site is shared as a link |
 | [`wrangler.jsonc`](wrangler.jsonc) | Tells Cloudflare Workers to serve the `public` folder |
