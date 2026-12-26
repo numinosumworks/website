@@ -1,37 +1,58 @@
-// The Numinosum Works mark as a solid object.
+// The Numinosum Works mandala as a solid object.
 //
-// Every part is cut from the measurements in branding/logo/mark.svg (a 200 x 200
-// drawing, centred here on 0,0), so at rest the model is the logo. The gold ring
-// and the dark centre always face the viewer; the diamond, the square and the
-// vermilion circle turn inside them, one after another, by whole half turns.
+// Every part is cut from the measurements of the hero SVG in index.html (a 400 x 400
+// drawing, centred here on 0,0), so at rest the model is the logo. The gold ring,
+// the cross and the dark centre always face the viewer; the figures between them
+// turn one after another, by amounts that bring each back onto itself.
 // Plain WebGL, no dependencies.
 
 const INK = '#0B0908', PARCHMENT = '#EDE3CF', GOLD = '#C9A24A', VERMILION = '#E0553A';
+const ASH = '#6B5E4C', RULE = '#3A322A';
 
 // Timing in seconds, angles in radians. These are the numbers to play with.
-const CYCLE = 14;                 // one full loop
+const CYCLE = 18;                 // one full loop
 const REST = 2.5;                 // stillness as the flat logo at the start of a loop
 const SWAY = { x: -0.3, y: 0.5 }; // how far the whole mark leans while it moves
 const POINTER = 0.35;             // how far it leans toward the pointer
 
-const VIEW = 236;      // drawing units across the canvas (the mark itself is 200)
-const DISTANCE = 760;  // camera distance, in the same units
+const VIEW = 472;      // drawing units across the canvas (the mark itself is 400)
+const DISTANCE = 1500; // camera distance, in the same units
 
-const HALF = Math.PI, FULL = Math.PI * 2;
+const HALF = Math.PI, FULL = Math.PI * 2, DIAGONAL = Math.SQRT1_2;
+const DASHES = 127;    // marks on the dotted ring
 
-// Later parts are slightly deeper, which keeps the drawing order of the SVG.
+// The third number of a band is its depth. Parts drawn later in the SVG are slightly
+// deeper, which keeps them in front.
 const PARTS = [
-  { solids: [band(95, 5, 5, GOLD)] },
+  // Frame: outer ring, cross and centre
   { solids: [
-      band(88, 4, 5.4, PARCHMENT, 4),
-      ball(6, VERMILION, 0, 88), ball(6, VERMILION, 88, 0),
-      ball(6, VERMILION, 0, -88), ball(6, VERMILION, -88, 0)],
-    turn: { axis: [0, 1, 0], angle: HALF, from: 2.5, to: 8 } },
-  { solids: [band(62 * Math.SQRT2, 3, 5.8, GOLD, 4, Math.PI / 4)],
-    turn: { axis: [1, 0, 0], angle: HALF, from: 4.2, to: 10 } },
-  { solids: [band(44, 5, 6.2, VERMILION)],
-    turn: { axis: [Math.SQRT1_2, Math.SQRT1_2, 0], angle: FULL, from: 5.5, to: 13 } },
-  { solids: [band(13, 26, 4.8, INK), band(26, 3, 6.6, GOLD), ball(7, PARCHMENT, 0, 0, 0)] },
+      band(194, 2, 7, GOLD),
+      box(0, 0, 364, 1, 5.4, 0, RULE), box(0, 0, 364, 1, 5.4, HALF / 2, RULE),
+      band(26, 52, 6, INK), band(52, 3, 8, GOLD), ball(7.6, PARCHMENT, 0, 0, 0)] }, // 7 across where it leaves the disc
+  // Dotted ring, turning like a dial
+  { solids: dashes(182, 2, 1, 2, ASH, DASHES),
+    turn: { axis: [0, 0, 1], angle: (FULL * 48) / DASHES, from: 2.5, to: 17.5 } },
+  // Diamond with the four red points
+  { solids: [
+      band(182, 1.5, 4, PARCHMENT, 4),
+      ball(7, VERMILION, 0, 182), ball(7, VERMILION, 182, 0),
+      ball(7, VERMILION, 0, -182), ball(7, VERMILION, -182, 0)],
+    turn: { axis: [0, 1, 0], angle: HALF, from: 2.5, to: 8.5 } },
+  // Square with the four gold points
+  { solids: [
+      band(129 * Math.SQRT2, 1.5, 4.3, GOLD, 4, HALF / 4),
+      ball(4, GOLD, 129, 129), ball(4, GOLD, -129, 129),
+      ball(4, GOLD, 129, -129), ball(4, GOLD, -129, -129)],
+    turn: { axis: [1, 0, 0], angle: HALF, from: 4.5, to: 11 } },
+  // Faint circle
+  { solids: [band(129, 1, 4.6, ASH)],
+    turn: { axis: [DIAGONAL, -DIAGONAL, 0], angle: HALF, from: 6, to: 12.5 } },
+  // Red diamond
+  { solids: [band(129, 2, 4.9, VERMILION, 4)],
+    turn: { axis: [0, 1, 0], angle: -HALF, from: 7.5, to: 14.5 } },
+  // Pale circle
+  { solids: [band(91, 1.5, 5.2, PARCHMENT)],
+    turn: { axis: [DIAGONAL, DIAGONAL, 0], angle: FULL, from: 8.5, to: 17.5 } },
 ];
 
 /* ---------- geometry: flat lists of position + normal ---------- */
@@ -54,6 +75,30 @@ function band(radius, width, depth, color, sides = 0, spin = 0) {
     wall(inner, -1);
   }
   return { data: new Float32Array(out), color, relief: 1 };
+}
+
+// A straight bar centred on x, y and turned by `angle`.
+function box(x, y, length, width, depth, angle, color) {
+  const c = Math.cos(angle), s = Math.sin(angle), out = [];
+  const place = (u, v, h) => [x + u * c - v * s, y + u * s + v * c, h];
+  const l = length / 2, w = width / 2, z = depth / 2;
+  const face = (points, normal) => quad(out, ...points.map((p) => place(...p)), normal, normal);
+  for (const k of [1, -1]) {
+    face([[-l, -w, k * z], [l, -w, k * z], [l, w, k * z], [-l, w, k * z]], [0, 0, k]);
+    face([[-l, k * w, -z], [l, k * w, -z], [l, k * w, z], [-l, k * w, z]], [-s * k, c * k, 0]);
+    face([[k * l, -w, -z], [k * l, w, -z], [k * l, w, z], [k * l, -w, z]], [c * k, s * k, 0]);
+  }
+  return { data: new Float32Array(out), color, relief: 1 };
+}
+
+// A dotted circle, merged into one solid. Starts at three o'clock like an SVG stroke.
+function dashes(radius, length, width, depth, color, count) {
+  const data = [];
+  for (let i = 0; i < count; i++) {
+    const a = -(i * FULL) / count - length / 2 / radius;
+    data.push(...box(radius * Math.cos(a), radius * Math.sin(a), length, width, depth, a + HALF / 2, color).data);
+  }
+  return [{ data: new Float32Array(data), color, relief: 1 }];
 }
 
 function ball(radius, color, x, y, relief = 0.35) {
@@ -111,7 +156,7 @@ void main() {
   facing = rotate * normal;
   float w = camera.x - p.z;
   // Scaled to the front faces, so the resting mark is exactly the size of the SVG.
-  gl_Position = vec4(p.xy * (camera.x - 2.8) / camera.y, -p.z / 150.0 * w, w);
+  gl_Position = vec4(p.xy * (camera.x - 2.4) / camera.y, -p.z / 300.0 * w, w);
 }`;
 const FRAGMENT = `
 precision mediump float;
