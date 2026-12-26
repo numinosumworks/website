@@ -35,7 +35,11 @@ nav a,footer a{padding:14px 0}
 .hero{display:flex;flex-wrap:wrap;align-items:center;gap:56px;padding:96px 0 104px}
 .hero-text{flex:999 1 480px;min-width:0;display:flex;flex-direction:column;gap:28px}
 .hero-mark{flex:1 1 340px;display:flex;justify-content:center}
-.hero-mark svg{width:100%;max-width:420px;height:auto}
+.hero-mark .stage{position:relative;width:100%;max-width:420px;aspect-ratio:1}
+.hero-mark svg{width:100%;height:100%;display:block;transition:opacity .6s}
+.hero-mark canvas{position:absolute;inset:0;display:block;opacity:0;transition:opacity .6s}
+.hero-mark .stage.live canvas{opacity:1}
+.hero-mark .stage.live svg{opacity:0}
 .kicker{color:var(--gold);letter-spacing:.14em}
 h1{font-size:clamp(52px,8vw,104px);line-height:.98;font-weight:500;letter-spacing:-.01em}
 h1 em{color:var(--verm)}
@@ -99,6 +103,7 @@ Numinosum Works
 </div>
 </div>
 <div class="hero-mark">
+<div class="stage" id="mandala">
 <svg role="img" aria-label="Numinosum Works mandala mark" viewBox="0 0 400 400" fill="none">
 <circle cx="200" cy="200" r="194" stroke="#C9A24A" stroke-width="2"/>
 <circle cx="200" cy="200" r="182" stroke="#6B5E4C" stroke-width="1" stroke-dasharray="2 7"/>
@@ -113,6 +118,7 @@ Numinosum Works
 <circle cx="200" cy="18" r="7" fill="#E0553A"/><circle cx="382" cy="200" r="7" fill="#E0553A"/><circle cx="200" cy="382" r="7" fill="#E0553A"/><circle cx="18" cy="200" r="7" fill="#E0553A"/>
 <circle cx="71" cy="71" r="4" fill="#C9A24A"/><circle cx="329" cy="71" r="4" fill="#C9A24A"/><circle cx="329" cy="329" r="4" fill="#C9A24A"/><circle cx="71" cy="329" r="4" fill="#C9A24A"/>
 </svg>
+</div>
 </div>
 </div>
 
@@ -163,5 +169,20 @@ Numinosum Works
 </footer>
 
 </div>
+<script type="module">
+// The 3D mandala replaces the flat one when WebGL is available and motion is welcome.
+const stage = document.getElementById('mandala');
+const still = matchMedia('(prefers-reduced-motion: reduce)');
+if (stage && !still.matches) {
+  import('./mandala.js').then(({ mountMandala }) => {
+    const m = mountMandala(stage);
+    stage.classList.add('live');
+    stage.querySelector('svg').setAttribute('aria-hidden', 'true');
+    m.start();
+    window.__mandala = m;
+    still.addEventListener('change', () => (still.matches ? (m.stop(), m.frame(0)) : m.start()));
+  }).catch(() => {});
+}
+</script>
 </body>
 </html>

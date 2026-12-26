@@ -4,20 +4,22 @@
 
 # website
 
-The source of [numinosum.works](https://numinosum.works), the website for [Numinosum Works](https://github.com/numinosumworks). It is a single static page with no build step and no dependencies.
+The source of [numinosum.works](https://numinosum.works), the website for [Numinosum Works](https://github.com/numinosumworks). It is a single static page with no build step. The only dependency, Three.js, is bundled in the repository.
 
 ## What is in here
 
 | Path | What it does |
 |---|---|
 | [`public/index.html`](public/index.html) | The whole site: markup and styles in one file |
+| [`public/mandala.js`](public/mandala.js) | The 3D mandala in the hero: the rings of the mark as a slow gyroscope |
+| [`public/vendor/`](public/vendor) | Three.js, bundled so the site loads nothing from other servers |
 | [`public/favicon.svg`](public/favicon.svg) | The browser tab icon |
 | [`public/og.png`](public/og.png) | The image shown when the site is shared as a link |
 | [`wrangler.jsonc`](wrangler.jsonc) | Tells Cloudflare Workers to serve the `public` folder |
 
 ## Preview
 
-Open `public/index.html` in a browser. Nothing needs installing.
+Serve the `public` folder over HTTP, for example with `npx serve public`, and open the address it prints. Opening the file directly shows the flat mark only, because browsers block script modules on `file://`.
 
 ## Deploy
 
