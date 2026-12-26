@@ -1,11 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" role="img" aria-label="Numinosum Works mark">
-<rect width="200" height="200" fill="#14110F"/><g transform="translate(24 24) scale(0.76)">
-<circle cx="100" cy="100" r="95" stroke="#C9A24A" stroke-width="8.0"/>
-<path d="M100 12 L188 100 L100 188 L12 100 Z" stroke="#EDE3CF" stroke-width="6.4"/>
-<rect x="38" y="38" width="124" height="124" stroke="#C9A24A" stroke-width="4.800000000000001"/>
-<circle cx="100" cy="100" r="44" stroke="#E0553A" stroke-width="8.0"/>
-<circle cx="100" cy="100" r="26" fill="#0B0908" stroke="#C9A24A" stroke-width="4.800000000000001"/>
-<circle cx="100" cy="100" r="7" fill="#EDE3CF"/>
-<circle cx="100" cy="12" r="6" fill="#E0553A"/><circle cx="188" cy="100" r="6" fill="#E0553A"/><circle cx="100" cy="188" r="6" fill="#E0553A"/><circle cx="12" cy="100" r="6" fill="#E0553A"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 424 424" fill="none" role="img" aria-label="Numinosum Works mark">
+<rect x="-12" y="-12" width="424" height="424" fill="#14110F"/>
+<circle cx="200" cy="200" r="194" stroke="#C9A24A" stroke-width="10"/>
+<circle cx="200" cy="200" r="182" stroke="#8A7A64" stroke-width="5" stroke-dasharray="8 21"/>
+<path d="M200 18 L382 200 L200 382 L18 200 Z" stroke="#EDE3CF" stroke-width="7.5"/>
+<rect x="71" y="71" width="258" height="258" stroke="#C9A24A" stroke-width="7.5"/>
+<circle cx="200" cy="200" r="129" stroke="#8A7A64" stroke-width="5"/>
+<path d="M200 71 L329 200 L200 329 L71 200 Z" stroke="#E0553A" stroke-width="10"/>
+<circle cx="200" cy="200" r="91" stroke="#EDE3CF" stroke-width="7.5"/>
+<path d="M200 18 V382 M18 200 H382" stroke="#5A4E41" stroke-width="5"/>
+<circle cx="200" cy="200" r="52" fill="#0B0908" stroke="#C9A24A" stroke-width="11.25"/>
+<circle cx="200" cy="200" r="14" fill="#EDE3CF"/>
+<circle cx="200" cy="18" r="14" fill="#E0553A"/><circle cx="382" cy="200" r="14" fill="#E0553A"/><circle cx="200" cy="382" r="14" fill="#E0553A"/><circle cx="18" cy="200" r="14" fill="#E0553A"/>
+<circle cx="71" cy="71" r="8" fill="#C9A24A"/><circle cx="329" cy="71" r="8" fill="#C9A24A"/><circle cx="329" cy="329" r="8" fill="#C9A24A"/><circle cx="71" cy="329" r="8" fill="#C9A24A"/>
 </svg>
