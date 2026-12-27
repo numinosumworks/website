@@ -26,7 +26,7 @@ Connect this repository to a Cloudflare Workers project. Every push to `main` th
 
 ## Changing the site
 
-Edit `public/index.html` and push to `main`. Colours are defined once at the top of the file and match the tokens in the [branding](https://github.com/numinosumworks/branding) repository.
+Edit `public/index.html` and open a pull request. Merging it puts the change live. Colours are defined once at the top of the file and match the tokens in the [branding](https://github.com/numinosumworks/branding) repository.
 
 ## Related
 
