@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 416 416" fill="none" role="img" aria-label="Tinctura mandala">
+<circle cx="200" cy="200" r="194" stroke="#C9A24A" stroke-width="7.2"/>
+<circle cx="200" cy="200" r="182" stroke="#8A7A64" stroke-width="4" stroke-dasharray="6.4 16.8"/>
+<path d="M200 136 C194.68 99.24 181.06 75.23 178.08 55.65 C175.25 28.27 224.75 28.27 221.92 55.65 C218.94 75.23 205.32 99.24 200 136 Z" stroke="#E0553A" stroke-width="7.2" stroke-linejoin="round"/>
+<path d="M245.25 154.75 C267.49 124.99 274.83 98.38 286.57 82.43 C303.93 61.07 338.93 96.07 317.57 113.43 C301.62 125.17 275.01 132.51 245.25 154.75 Z" stroke="#EDE3CF" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M264 200 C300.76 194.68 324.77 181.06 344.35 178.08 C371.73 175.25 371.73 224.75 344.35 221.92 C324.77 218.94 300.76 205.32 264 200 Z" stroke="#E0553A" stroke-width="7.2" stroke-linejoin="round"/>
+<path d="M245.25 245.25 C275.01 267.49 301.62 274.83 317.57 286.57 C338.93 303.93 303.93 338.93 286.57 317.57 C274.83 301.62 267.49 275.01 245.25 245.25 Z" stroke="#EDE3CF" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M200 264 C205.32 300.76 218.94 324.77 221.92 344.35 C224.75 371.73 175.25 371.73 178.08 344.35 C181.06 324.77 194.68 300.76 200 264 Z" stroke="#E0553A" stroke-width="7.2" stroke-linejoin="round"/>
+<path d="M154.75 245.25 C132.51 275.01 125.17 301.62 113.43 317.57 C96.07 338.93 61.07 303.93 82.43 286.57 C98.38 274.83 124.99 267.49 154.75 245.25 Z" stroke="#EDE3CF" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M136 200 C99.24 205.32 75.23 218.94 55.65 221.92 C28.27 224.75 28.27 175.25 55.65 178.08 C75.23 181.06 99.24 194.68 136 200 Z" stroke="#E0553A" stroke-width="7.2" stroke-linejoin="round"/>
+<path d="M154.75 154.75 C124.99 132.51 98.38 125.17 82.43 113.43 C61.07 96.07 96.07 61.07 113.43 82.43 C125.17 98.38 132.51 124.99 154.75 154.75 Z" stroke="#EDE3CF" stroke-width="5.4" stroke-linejoin="round"/>
+<circle cx="200" cy="200" r="80" stroke="#C9A24A" stroke-width="5.4"/>
+<circle cx="200" cy="200" r="52" fill="#0B0908" stroke="#C9A24A" stroke-width="10.8"/>
+<path d="M200 164 C200 164 224 196 224 212 A24 24 0 0 1 176 212 C176 196 200 164 200 164 Z" fill="#E0553A"/>
+<circle cx="200" cy="210" r="10.8" fill="#EDE3CF"/>
+<circle cx="200" cy="18" r="9" fill="#E0553A"/>
+<circle cx="328.69" cy="71.31" r="6.3" fill="#C9A24A"/>
+<circle cx="382" cy="200" r="9" fill="#E0553A"/>
+<circle cx="328.69" cy="328.69" r="6.3" fill="#C9A24A"/>
+<circle cx="200" cy="382" r="9" fill="#E0553A"/>
+<circle cx="71.31" cy="328.69" r="6.3" fill="#C9A24A"/>
+<circle cx="18" cy="200" r="9" fill="#E0553A"/>
+<circle cx="71.31" cy="71.31" r="6.3" fill="#C9A24A"/>
+</svg>
