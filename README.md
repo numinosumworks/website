@@ -12,6 +12,7 @@ The source of [numinosum.works](https://numinosum.works), the website for [Numin
 |---|---|
 | [`public/index.html`](public/index.html) | The whole site: markup and styles in one file |
 | [`public/mandala.js`](public/mandala.js) | The hero mandala in 3D, built from the measurements of the SVG in `index.html` |
+| [`public/works/`](public/works) | The mandala of each work, copied from the small versions in [branding](https://github.com/numinosumworks/branding) |
 | [`public/favicon.svg`](public/favicon.svg) | The browser tab icon |
 | [`public/og.png`](public/og.png) | The image shown when the site is shared as a link |
 | [`wrangler.jsonc`](wrangler.jsonc) | Tells Cloudflare Workers to serve the `public` folder |

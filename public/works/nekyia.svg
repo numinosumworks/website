@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 416 416" fill="none" role="img" aria-label="Nekyia mandala">
+<circle cx="200" cy="200" r="194" stroke="#C9A24A" stroke-width="7.2"/>
+<circle cx="200" cy="200" r="182" stroke="#8A7A64" stroke-width="4" stroke-dasharray="6.4 16.8"/>
+<path d="M88 88 L174 88 L174 64 L154 64 L154 44 L246 44 L246 64 L226 64 L226 88 L312 88" stroke="#EDE3CF" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M312 88 L312 174 L336 174 L336 154 L356 154 L356 246 L336 246 L336 226 L312 226 L312 312" stroke="#EDE3CF" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M312 312 L234 312 L234 356" stroke="#EDE3CF" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M166 356 L166 312 L88 312" stroke="#EDE3CF" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M88 312 L88 226 L64 226 L64 246 L44 246 L44 154 L64 154 L64 174 L88 174 L88 88" stroke="#EDE3CF" stroke-width="5.4" stroke-linejoin="round"/>
+<circle cx="200" cy="200" r="88" stroke="#C9A24A" stroke-width="5.4"/>
+<path d="M192 252 V382 M208 252 V382" stroke="#E0553A" stroke-width="7.2" stroke-linejoin="round"/>
+<circle cx="200" cy="200" r="62" fill="#0B0908" stroke="#E0553A" stroke-width="10.8"/>
+<circle cx="200" cy="200" r="12.6" fill="#EDE3CF"/>
+<circle cx="200" cy="382" r="12.6" fill="#E0553A"/>
+<circle cx="200" cy="18" r="7.2" fill="#C9A24A"/>
+<circle cx="382" cy="200" r="7.2" fill="#C9A24A"/>
+<circle cx="18" cy="200" r="7.2" fill="#C9A24A"/>
+</svg>
