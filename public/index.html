@@ -60,6 +60,12 @@ h2{font-size:52px;font-weight:500;line-height:1.05}
 .work h3{flex:1 1 200px;font-size:36px;font-weight:500}
 .work p{flex:2 1 320px;font-size:21px;line-height:1.4;font-style:italic;color:var(--soft)}
 .work .state{flex:1 1 220px;font-family:var(--mono);font-size:13px;color:var(--muted)}
+.work .what{flex:2 1 320px;display:flex;flex-direction:column;gap:10px}
+.work .what p{flex:none}
+.work .what p.plain{font-size:20px;font-style:normal;color:var(--parch)}
+.work .state a{display:inline-block;padding:10px 0}
+.work[id]{scroll-margin-top:24px}
+.reserved{padding:56px 0 20px;color:var(--muted)}
 .imprints-intro{max-width:640px;margin-bottom:40px;font-size:23px;line-height:1.45;color:var(--soft)}
 .cards{display:flex;flex-wrap:wrap;gap:24px}
 .card{flex:1 1 380px;min-width:0;padding:36px;border:1px solid var(--rule);background:var(--abyss);display:flex;flex-direction:column;gap:18px}
@@ -136,12 +142,16 @@ Numinosum Works
 </div>
 
 <section id="works">
-<div class="head"><h2>The works</h2><div class="mono">Index · five names reserved</div></div>
-<div class="work"><div class="no">I</div><h3>Shadow</h3><p>What the conscious self refuses to see.</p><div class="state">Unannounced</div></div>
-<div class="work"><div class="no">II</div><h3>Persona</h3><p>The mask worn toward the world.</p><div class="state">Unannounced</div></div>
-<div class="work"><div class="no">III</div><h3>Temenos</h3><p>The protected precinct where the work can happen.</p><div class="state">Unannounced</div></div>
-<div class="work"><div class="no">IV</div><h3>Trickster</h3><p>The one who breaks the rules so something new gets in.</p><div class="state">Unannounced</div></div>
-<div class="work"><div class="no">V</div><h3>Mandala</h3><p>The circle that holds the whole together.</p><div class="state">Unannounced</div></div>
+<div class="head"><h2>The works</h2><div class="mono">Index · three works, five names reserved</div></div>
+<div class="work" id="tinctura"><div class="no">I</div><h3>Tinctura</h3><div class="what"><p>The red tincture: a little of it changes everything it touches.</p><p class="plain">A small container registry for homelabs, built for AI agents to install, run and repair.</p></div><div class="state">In design<br><a href="https://github.com/numinosumworks/tinctura">github.com/numinosumworks/tinctura</a></div></div>
+<div class="work" id="nekyia"><div class="no">II</div><h3>Nekyia</h3><div class="what"><p>The threshold where blood lets the dead speak.</p><p class="plain">A gateway that decides what may enter your home network, following the Kubernetes Gateway API.</p></div><div class="state">Planned<br><a href="https://github.com/numinosumworks/nekyia">github.com/numinosumworks/nekyia</a></div></div>
+<div class="work" id="rubedo"><div class="no">III</div><h3>Rubedo</h3><div class="what"><p>The reddening: the last stage, when the work comes to life.</p><p class="plain">A small, Kubernetes-compatible cluster for a home server or a few machines.</p></div><div class="state">Planned<br><a href="https://github.com/numinosumworks/rubedo">github.com/numinosumworks/rubedo</a></div></div>
+<div class="mono reserved">Names reserved</div>
+<div class="work"><div class="no">IV</div><h3>Shadow</h3><p>What the conscious self refuses to see.</p><div class="state">Unannounced</div></div>
+<div class="work"><div class="no">V</div><h3>Persona</h3><p>The mask worn toward the world.</p><div class="state">Unannounced</div></div>
+<div class="work"><div class="no">VI</div><h3>Temenos</h3><p>The protected precinct where the work can happen.</p><div class="state">Unannounced</div></div>
+<div class="work"><div class="no">VII</div><h3>Trickster</h3><p>The one who breaks the rules so something new gets in.</p><div class="state">Unannounced</div></div>
+<div class="work"><div class="no">VIII</div><h3>Mandala</h3><p>The circle that holds the whole together.</p><div class="state">Unannounced</div></div>
 </section>
 
 <section id="imprints">
