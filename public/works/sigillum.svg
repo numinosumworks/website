@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 416 416" fill="none" role="img" aria-label="Sigillum mandala">
+<circle cx="200" cy="200" r="194" stroke="#C9A24A" stroke-width="7.2"/>
+<circle cx="200" cy="200" r="182" stroke="#8A7A64" stroke-width="4" stroke-dasharray="6.4 16.8"/>
+<path d="M200 50 C219.52 50.84 244.68 48.24 263.45 57.49 C282.22 66.74 297.43 87.23 312.61 105.51 C327.79 123.79 349.06 145.35 354.55 167.15 C360.04 188.95 350.75 213.57 345.54 236.29 C340.34 259.01 335.93 287.61 323.33 303.49 C310.73 319.37 286.66 321.41 269.95 331.56 C253.25 341.71 239.51 359.39 223.1 364.38 C206.7 369.38 187.71 367.54 171.52 361.51 C155.34 355.47 143.44 341.22 126 328.17 C108.56 315.12 78.89 302 66.86 283.2 C54.82 264.4 56.19 239.16 53.81 215.37 C51.43 191.57 44.83 161.45 52.58 140.44 C60.33 119.42 84.68 103.93 100.3 89.27 C115.92 74.61 129.69 59.01 146.3 52.47 C162.92 45.92 180.48 49.16 200 50 Z" fill="#E0553A"/>
+<circle cx="200" cy="200" r="122" fill="#14110F" stroke="#EDE3CF" stroke-width="7.2"/>
+<circle cx="200" cy="200" r="84" stroke="#C9A24A" stroke-width="5.4"/>
+<path d="M180 236 L166 268 H234 L220 236 Z" fill="#0B0908" stroke="#C9A24A" stroke-width="9" stroke-linejoin="round"/>
+<circle cx="200" cy="200" r="46" fill="#0B0908" stroke="#C9A24A" stroke-width="9"/>
+<path d="M181 234 L169 265.8 H231 L219 234 Z" fill="#0B0908"/>
+<circle cx="200" cy="200" r="12.6" fill="#EDE3CF"/>
+<circle cx="200" cy="18" r="9" fill="#E0553A"/>
+<circle cx="382" cy="200" r="9" fill="#E0553A"/>
+<circle cx="200" cy="382" r="9" fill="#E0553A"/>
+<circle cx="18" cy="200" r="9" fill="#E0553A"/>
+</svg>
