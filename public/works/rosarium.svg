@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 416 416" fill="none" role="img" aria-label="Rosarium mandala">
+<circle cx="200" cy="200" r="194" stroke="#C9A24A" stroke-width="7.2"/>
+<circle cx="200" cy="200" r="182" stroke="#8A7A64" stroke-width="4" stroke-dasharray="6.4 16.8"/>
+<path d="M243.58 114.46 Q263.39 64.05 302.27 59.23 Q309.7 97.7 267.88 132.12 Z" fill="#14110F" stroke="#C9A24A" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M294.82 215.02 Q348.88 218.28 365.48 253.77 Q331.19 272.72 285.54 243.58 Z" fill="#14110F" stroke="#C9A24A" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M215.02 294.82 Q228.62 347.24 200 374 Q171.38 347.24 184.98 294.82 Z" fill="#14110F" stroke="#C9A24A" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M114.46 243.58 Q68.81 272.72 34.52 253.77 Q51.12 218.28 105.18 215.02 Z" fill="#14110F" stroke="#C9A24A" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M132.12 132.12 Q90.3 97.7 97.73 59.23 Q136.61 64.05 156.42 114.46 Z" fill="#14110F" stroke="#C9A24A" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M183.26 142.38 C122.93 122.93 105.86 61.48 164.57 46.02 Q190.33 46.25 200 53.06 Q209.67 46.25 235.43 46.02 C294.14 61.48 277.07 122.93 216.74 142.38 Z" fill="#14110F" stroke="#EDE3CF" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M249.62 166.27 C249.48 102.88 302.65 67.66 335.49 118.72 Q343.23 143.29 339.75 154.59 Q349.21 161.69 357.39 186.12 C360.83 246.73 297.12 249.48 259.97 198.12 Z" fill="#14110F" stroke="#EDE3CF" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M247.41 236.77 C307.66 217.05 357.58 256.73 319.17 303.74 Q298.2 318.7 286.37 318.88 Q282.54 330.07 261.84 345.4 C205.26 367.4 182.95 307.66 220.32 256.45 Z" fill="#14110F" stroke="#EDE3CF" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M179.68 256.45 C217.05 307.66 194.74 367.4 138.16 345.4 Q117.46 330.07 113.63 318.88 Q101.8 318.7 80.83 303.74 C42.42 256.73 92.34 217.05 152.59 236.77 Z" fill="#14110F" stroke="#EDE3CF" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M140.03 198.12 C102.88 249.48 39.17 246.73 42.61 186.12 Q50.79 161.69 60.25 154.59 Q56.77 143.29 64.51 118.72 C97.35 67.66 150.52 102.88 150.38 166.27 Z" fill="#14110F" stroke="#EDE3CF" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M215.55 154.59 C184.05 121.61 199.79 81.28 242.54 96.39 Q258.19 107.6 261.22 115.73 Q269.9 116.1 285.39 127.53 C312.97 163.51 279.49 190.94 238.38 171.18 Z" fill="#E0553A" stroke="#E0553A" stroke-width="7.2" stroke-linejoin="round"/>
+<path d="M247.99 200.75 C269.63 160.61 312.85 163.12 311.68 208.44 Q305.86 226.79 299.06 232.19 Q301.39 240.55 295.31 258.82 C269.61 296.17 233.18 272.8 239.27 227.6 Z" fill="#E0553A" stroke="#E0553A" stroke-width="7.2" stroke-linejoin="round"/>
+<path d="M214.11 245.88 C258.98 254.05 269.95 295.92 226.49 308.82 Q207.24 308.96 200 304.16 Q192.76 308.96 173.51 308.82 C130.05 295.92 141.02 254.05 185.89 245.88 Z" fill="#E0553A" stroke="#E0553A" stroke-width="7.2" stroke-linejoin="round"/>
+<path d="M160.73 227.6 C166.82 272.8 130.39 296.17 104.69 258.82 Q98.61 240.55 100.94 232.19 Q94.14 226.79 88.32 208.44 C87.15 163.12 130.37 160.61 152.01 200.75 Z" fill="#E0553A" stroke="#E0553A" stroke-width="7.2" stroke-linejoin="round"/>
+<path d="M161.62 171.18 C120.51 190.94 87.03 163.51 114.61 127.53 Q130.1 116.1 138.78 115.73 Q141.81 107.6 157.46 96.39 C200.21 81.28 215.95 121.61 184.45 154.59 Z" fill="#E0553A" stroke="#E0553A" stroke-width="7.2" stroke-linejoin="round"/>
+<path d="M188.24 161.77 C155.76 159.46 150.04 131.48 181.08 122.27 Q194.83 122.17 200 125.6 Q205.17 122.17 218.92 122.27 C249.96 131.48 244.24 159.46 211.76 161.77 Z" fill="#E0553A" stroke="#14110F" stroke-width="7.2" stroke-linejoin="round"/>
+<path d="M232.73 177 C224.88 145.4 249.72 131.31 268.08 157.99 Q272.42 171.03 270.76 177.01 Q275.62 180.87 279.77 193.97 C280.6 226.35 252.22 229.55 240 199.37 Z" fill="#E0553A" stroke="#14110F" stroke-width="7.2" stroke-linejoin="round"/>
+<path d="M231.99 224.02 C259.61 206.79 280.7 226.06 261 251.76 Q249.93 259.93 243.73 260.19 Q241.56 266 230.38 274.01 C199.85 284.8 188.04 258.8 212.96 237.84 Z" fill="#E0553A" stroke="#14110F" stroke-width="7.2" stroke-linejoin="round"/>
+<path d="M187.04 237.84 C211.96 258.8 200.15 284.8 169.62 274.01 Q158.44 266 156.27 260.19 Q150.07 259.93 139 251.76 C119.3 226.06 140.39 206.79 168.01 224.02 Z" fill="#E0553A" stroke="#14110F" stroke-width="7.2" stroke-linejoin="round"/>
+<path d="M160 199.37 C147.78 229.55 119.4 226.35 120.23 193.97 Q124.38 180.87 129.24 177.01 Q127.58 171.03 131.92 157.99 C150.28 131.31 175.12 145.4 167.27 177 Z" fill="#E0553A" stroke="#14110F" stroke-width="7.2" stroke-linejoin="round"/>
+<circle cx="200" cy="200" r="46" fill="#0B0908" stroke="#C9A24A" stroke-width="10.8"/>
+<circle cx="200" cy="200" r="12.6" fill="#EDE3CF"/>
+<circle cx="306.98" cy="52.76" r="8.1" fill="#C9A24A"/>
+<circle cx="373.09" cy="256.24" r="8.1" fill="#C9A24A"/>
+<circle cx="200" cy="382" r="8.1" fill="#C9A24A"/>
+<circle cx="26.91" cy="256.24" r="8.1" fill="#C9A24A"/>
+<circle cx="93.02" cy="52.76" r="8.1" fill="#C9A24A"/>
+<circle cx="200" cy="18" r="9" fill="#E0553A"/>
+<circle cx="373.09" cy="143.76" r="9" fill="#E0553A"/>
+<circle cx="306.98" cy="347.24" r="9" fill="#E0553A"/>
+<circle cx="93.02" cy="347.24" r="9" fill="#E0553A"/>
+<circle cx="26.91" cy="143.76" r="9" fill="#E0553A"/>
+</svg>
